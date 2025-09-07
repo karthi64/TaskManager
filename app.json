@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "TaskManager",
+    "slug": "TaskManager",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/irisicon.png",
+    "scheme": "taskmanager",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/irisicon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.kartickraja.TaskManager"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/irisicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/irisicon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "1bb1f931-07f1-43c0-8f64-b4cf13878b03"
+      }
+    }
+  }
+}
